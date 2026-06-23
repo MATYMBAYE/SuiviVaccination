@@ -2,28 +2,28 @@
 
 :root {
   /* Color system */
-  --color-bg: #0F035C;
-  --color-bg-card: rgba(15, 3, 92, 0.5);
-  --color-bg-card-hover: rgba(187, 213, 252, 0.15);
-  --color-border: rgba(187, 213, 252, 0.2);
-  --color-border-glow: rgba(63, 250, 213, 0.6);
+  --color-bg: #8FBAFA;
+  --color-bg-card: rgba(255, 255, 255, 0.65);
+  --color-bg-card-hover: rgba(255, 255, 255, 0.85);
+  --color-border: rgba(15, 3, 92, 0.15);
+  --color-border-glow: rgba(143, 186, 250, 0.8);
   
   --color-primary: #BBD5FC;
   --color-secondary: #BBD5FC;
   --color-accent: #3FFAD5;
-  --color-success: #61FAAD;
+  --color-success: #035C30;
   --color-success-dark: #035C30;
   
-  --color-text-primary: #FFFFFF;
-  --color-text-secondary: #BDC3EA;
-  --color-text-muted: #7E89C1;
+  --color-text-primary: #0F035C;
+  --color-text-secondary: #2C3E50;
+  --color-text-muted: #5D6D7E;
   
   --gradient-glow: linear-gradient(135deg, #BBD5FC 0%, #BBD5FC 50%, #3FFAD5 100%);
   --gradient-success: linear-gradient(135deg, #035C30 0%, #61FAAD 100%);
-  --gradient-card: linear-gradient(135deg, rgba(15, 3, 92, 0.7) 0%, rgba(20, 20, 120, 0.4) 100%);
+  --gradient-card: linear-gradient(135deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0.55) 100%);
   
-  --shadow-glow: 0 0 20px rgba(187, 213, 252, 0.3);
-  --shadow-glow-success: 0 0 20px rgba(97, 250, 173, 0.3);
+  --shadow-glow: 0 8px 32px 0 rgba(15, 3, 92, 0.1);
+  --shadow-glow-success: 0 0 20px rgba(3, 92, 48, 0.2);
   
   /* Font parameters */
   --font-title: 'Outfit', sans-serif;
@@ -43,9 +43,9 @@ body {
   font-family: var(--font-body);
   background-color: var(--color-bg);
   background-image: 
-    radial-gradient(circle at 10% 20%, rgba(187, 213, 252, 0.15) 0%, transparent 40%),
-    radial-gradient(circle at 90% 80%, rgba(187, 213, 252, 0.1) 0%, transparent 40%),
-    radial-gradient(circle at 50% 50%, rgba(15, 3, 92, 0.5) 0%, #080133 100%);
+    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.3) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.2) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(143, 186, 250, 0.6) 0%, #8FBAFA 100%);
   background-attachment: fixed;
   color: var(--color-text-primary);
   min-height: 100vh;
@@ -251,7 +251,7 @@ a:hover {
 .form-input, .form-select, .form-textarea {
   width: 100%;
   padding: 0.8rem 1rem;
-  background: rgba(15, 3, 92, 0.8);
+  background: rgba(255, 255, 255, 0.8);
   border: 1px solid var(--color-border);
   border-radius: 10px;
   color: var(--color-text-primary);
@@ -287,8 +287,8 @@ a:hover {
 }
 
 .custom-table th {
-  background: rgba(15, 3, 92, 0.9);
-  color: var(--color-secondary);
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-text-primary);
   font-family: var(--font-title);
   font-weight: 600;
   padding: 1rem 1.25rem;
@@ -402,7 +402,7 @@ a:hover {
 /* Sidebar navigation */
 .sidebar {
   width: var(--sidebar-width);
-  background: rgba(8, 1, 51, 0.9);
+  background: rgba(255, 255, 255, 0.75);
   backdrop-filter: blur(20px);
   border-right: 1px solid var(--color-border);
   display: flex;
