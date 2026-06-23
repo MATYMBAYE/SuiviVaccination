@@ -4,11 +4,11 @@
   /* Color system */
   --color-bg: #0F035C;
   --color-bg-card: rgba(15, 3, 92, 0.5);
-  --color-bg-card-hover: rgba(63, 100, 250, 0.15);
+  --color-bg-card-hover: rgba(187, 213, 252, 0.15);
   --color-border: rgba(63, 194, 250, 0.2);
   --color-border-glow: rgba(63, 250, 213, 0.6);
   
-  --color-primary: #3F64FA;
+  --color-primary: #BBD5FC;
   --color-secondary: #3FC2FA;
   --color-accent: #3FFAD5;
   --color-success: #61FAAD;
@@ -18,11 +18,11 @@
   --color-text-secondary: #BDC3EA;
   --color-text-muted: #7E89C1;
   
-  --gradient-glow: linear-gradient(135deg, #3F64FA 0%, #3FC2FA 50%, #3FFAD5 100%);
+  --gradient-glow: linear-gradient(135deg, #BBD5FC 0%, #3FC2FA 50%, #3FFAD5 100%);
   --gradient-success: linear-gradient(135deg, #035C30 0%, #61FAAD 100%);
   --gradient-card: linear-gradient(135deg, rgba(15, 3, 92, 0.7) 0%, rgba(20, 20, 120, 0.4) 100%);
   
-  --shadow-glow: 0 0 20px rgba(63, 100, 250, 0.3);
+  --shadow-glow: 0 0 20px rgba(187, 213, 252, 0.3);
   --shadow-glow-success: 0 0 20px rgba(97, 250, 173, 0.3);
   
   /* Font parameters */
@@ -139,10 +139,10 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(63, 100, 250, 0.1);
+  background: rgba(187, 213, 252, 0.1);
   border: 1px solid var(--color-border);
   color: var(--color-secondary);
-  box-shadow: inset 0 0 10px rgba(63, 100, 250, 0.2);
+  box-shadow: inset 0 0 10px rgba(187, 213, 252, 0.2);
 }
 
 .stat-icon.success {
@@ -192,7 +192,7 @@ a:hover {
 .btn-primary {
   background: var(--gradient-glow);
   color: var(--color-bg);
-  box-shadow: 0 4px 15px rgba(63, 100, 250, 0.4);
+  box-shadow: 0 4px 15px rgba(187, 213, 252, 0.4);
 }
 
 .btn-primary:hover {
@@ -303,7 +303,7 @@ a:hover {
 }
 
 .custom-table tr:hover {
-  background: rgba(63, 100, 250, 0.08);
+  background: rgba(187, 213, 252, 0.08);
 }
 
 .custom-table tr:last-child td {
@@ -467,7 +467,7 @@ a:hover {
 .alert-banner {
   padding: 1rem 1.5rem;
   border-radius: 12px;
-  background: rgba(63, 100, 250, 0.1);
+  background: rgba(187, 213, 252, 0.1);
   border-left: 5px solid var(--color-primary);
   margin-bottom: 1.5rem;
   display: flex;
