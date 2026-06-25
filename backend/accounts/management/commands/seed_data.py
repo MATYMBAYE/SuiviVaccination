@@ -32,39 +32,39 @@ class Command(BaseCommand):
         admin = User.objects.create_superuser(
             email='admin@test.com',
             password='admin123',
-            first_name='Jean',
-            last_name='Dupont',
+            first_name='Felix',
+            last_name='Diop',
             role='admin'
         )
         
         agent = User.objects.create_user(
             email='agent@test.com',
             password='agent123',
-            first_name='Marie',
-            last_name='Curie',
+            first_name='Astou',
+            last_name='Fall',
             role='agent'
         )
         
         patient = User.objects.create_user(
             email='patient@test.com',
             password='patient123',
-            first_name='Maty',
-            last_name='Mbaye',
+            first_name='Malick',
+            last_name='Diallo',
             role='patient'
         )
 
         p2 = User.objects.create_user(
             email='patient2@test.com',
             password='patient123',
-            first_name='Lucas',
-            last_name='Martin',
+            first_name='Malick',
+            last_name='Diallo',
             role='patient'
         )
         p3 = User.objects.create_user(
             email='patient3@test.com',
             password='patient123',
-            first_name='Emma',
-            last_name='Petit',
+            first_name='Malick',
+            last_name='Diallo',
             role='patient'
         )
 

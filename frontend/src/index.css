@@ -2,28 +2,28 @@
 
 :root {
   /* Color system */
-  --color-bg: #8FBAFA;
-  --color-bg-card: rgba(255, 255, 255, 0.65);
-  --color-bg-card-hover: rgba(255, 255, 255, 0.85);
-  --color-border: rgba(15, 3, 92, 0.15);
-  --color-border-glow: rgba(143, 186, 250, 0.8);
+  --color-bg: #BBE0FC; /* Confiance: Bleu doux agréable et visible */
+  --color-bg-card: rgba(255, 255, 255, 0.7); /* Simplicité: Fond de carte translucide blanc */
+  --color-bg-card-hover: rgba(255, 255, 255, 0.9);
+  --color-border: rgba(37, 99, 235, 0.08); /* Confiance: Bordure bleue très douce */
+  --color-border-glow: rgba(16, 185, 129, 0.4); /* Santé: Lueur verte douce */
   
-  --color-primary: #BBD5FC;
-  --color-secondary: #BBD5FC;
-  --color-accent: #3FFAD5;
-  --color-success: #035C30;
-  --color-success-dark: #035C30;
+  --color-primary: #2563EB; /* Confiance: Bleu roi moderne */
+  --color-secondary: #10B981; /* Santé: Vert émeraude */
+  --color-accent: #059669; /* Santé: Vert accent */
+  --color-success: #059669; /* Santé: Vert succès */
+  --color-success-dark: #047857;
   
-  --color-text-primary: #0F035C;
-  --color-text-secondary: #2C3E50;
-  --color-text-muted: #5D6D7E;
+  --color-text-primary: #0F172A; /* Sécurité: Texte sombre haute lisibilité */
+  --color-text-secondary: #475569; /* Simplicité: Texte secondaire gris ardoise */
+  --color-text-muted: #64748B; /* Simplicité: Libellés gris moyen */
   
-  --gradient-glow: linear-gradient(135deg, #BBD5FC 0%, #BBD5FC 50%, #3FFAD5 100%);
-  --gradient-success: linear-gradient(135deg, #035C30 0%, #61FAAD 100%);
-  --gradient-card: linear-gradient(135deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0.55) 100%);
+  --gradient-glow: linear-gradient(135deg, #3B82F6 0%, #10B981 100%); /* Confiance vers Santé */
+  --gradient-success: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  --gradient-card: linear-gradient(135deg, rgba(255, 255, 255, 0.85) 0%, rgba(248, 250, 252, 0.75) 100%);
   
-  --shadow-glow: 0 8px 32px 0 rgba(15, 3, 92, 0.1);
-  --shadow-glow-success: 0 0 20px rgba(3, 92, 48, 0.2);
+  --shadow-glow: 0 8px 32px 0 rgba(37, 99, 235, 0.06); /* Ombre douce bleue */
+  --shadow-glow-success: 0 0 20px rgba(16, 185, 129, 0.1);
   
   /* Font parameters */
   --font-title: 'Outfit', sans-serif;
@@ -43,9 +43,9 @@ body {
   font-family: var(--font-body);
   background-color: var(--color-bg);
   background-image: 
-    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.3) 0%, transparent 40%),
-    radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.2) 0%, transparent 40%),
-    radial-gradient(circle at 50% 50%, rgba(143, 186, 250, 0.6) 0%, #8FBAFA 100%);
+    radial-gradient(circle at 10% 20%, rgba(16, 185, 129, 0.08) 0%, transparent 45%), /* Santé (Vert) */
+    radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.3) 0%, transparent 45%), /* Éclat blanc doux */
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.2) 0%, var(--color-bg) 100%);
   background-attachment: fixed;
   color: var(--color-text-primary);
   min-height: 100vh;
@@ -115,7 +115,7 @@ a:hover {
   border: 1px solid var(--color-border);
   border-radius: 16px;
   padding: 1.5rem;
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  box-shadow: 0 8px 32px 0 rgba(15, 23, 42, 0.06);
   transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1), border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -191,31 +191,31 @@ a:hover {
 
 .btn-primary {
   background: var(--gradient-glow);
-  color: var(--color-bg);
-  box-shadow: 0 4px 15px rgba(187, 213, 252, 0.4);
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.2);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(63, 250, 213, 0.6);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.3);
   opacity: 0.95;
 }
 
 .btn-secondary {
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.5);
   border: 1px solid var(--color-border);
   color: var(--color-text-primary);
 }
 
 .btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: var(--color-secondary);
+  background: rgba(255, 255, 255, 0.8);
+  border-color: var(--color-primary);
 }
 
 .btn-success {
   background: var(--gradient-success);
-  color: var(--color-text-primary);
-  box-shadow: 0 4px 15px rgba(3, 92, 48, 0.4);
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.2);
 }
 
 .btn-success:hover {
@@ -251,8 +251,8 @@ a:hover {
 .form-input, .form-select, .form-textarea {
   width: 100%;
   padding: 0.8rem 1rem;
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid var(--color-border);
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(37, 99, 235, 0.15);
   border-radius: 10px;
   color: var(--color-text-primary);
   font-family: inherit;
@@ -260,9 +260,14 @@ a:hover {
   transition: all 0.3s ease;
 }
 
+.form-select option {
+  background: #ffffff;
+  color: var(--color-text-primary);
+}
+
 .form-input:focus, .form-select:focus, .form-textarea:focus {
-  border-color: var(--color-accent);
-  box-shadow: 0 0 10px rgba(63, 250, 213, 0.3);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 10px rgba(37, 99, 235, 0.15);
   outline: none;
 }
 
@@ -287,7 +292,7 @@ a:hover {
 }
 
 .custom-table th {
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(241, 245, 249, 0.95);
   color: var(--color-text-primary);
   font-family: var(--font-title);
   font-weight: 600;
@@ -386,7 +391,7 @@ a:hover {
 }
 
 .timeline-content {
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(255, 255, 255, 0.7);
   border: 1px solid var(--color-border);
   border-radius: 12px;
   padding: 1.25rem;
@@ -402,7 +407,7 @@ a:hover {
 /* Sidebar navigation */
 .sidebar {
   width: var(--sidebar-width);
-  background: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(20px);
   border-right: 1px solid var(--color-border);
   display: flex;
@@ -439,9 +444,9 @@ a:hover {
 }
 
 .sidebar-link:hover, .sidebar-link.active {
-  background: var(--color-bg-card-hover);
-  color: var(--color-accent);
-  border-left: 4px solid var(--color-accent);
+  background: rgba(37, 99, 235, 0.06);
+  color: var(--color-primary);
+  transform: translateX(4px);
 }
 
 /* Navigation layout wrapper */
