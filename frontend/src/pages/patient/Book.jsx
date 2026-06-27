@@ -96,7 +96,7 @@ const BookAppointment = () => {
               <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <Calendar size={18} style={{ color: 'var(--color-secondary)' }} />
-                  <span style={{ fontWeight: '700', color: '#ffffff' }}>{new Date(s.date).toLocaleDateString()}</span>
+                  <span style={{ fontWeight: '700', color: 'var(--color-text-primary)' }}>{new Date(s.date).toLocaleDateString()}</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <Clock size={18} style={{ color: 'var(--color-accent)' }} />

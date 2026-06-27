@@ -122,7 +122,7 @@ const VaccinesManagement = () => {
             <tbody>
               {vaccines.map(v => (
                 <tr key={v.id}>
-                  <td style={{ fontWeight: '700', color: '#ffffff' }}>{v.nom}</td>
+                  <td style={{ fontWeight: '700', color: 'var(--color-text-primary)' }}>{v.nom}</td>
                   <td>{v.fabricant}</td>
                   <td>{v.nombre_doses} dose(s)</td>
                   <td>

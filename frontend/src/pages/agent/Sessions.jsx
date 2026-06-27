@@ -138,7 +138,7 @@ const SessionsManagement = () => {
               {sessions.map(s => (
                 <tr key={s.id}>
                   <td>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: '700', color: '#ffffff' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: '700', color: 'var(--color-text-primary)' }}>
                       <Calendar size={16} style={{ color: 'var(--color-secondary)' }} />
                       <span>{s.date}</span>
                     </div>

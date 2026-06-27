@@ -28,12 +28,5 @@ urlpatterns = [
     path('api/docs/', SpectacularSwaggerView.as_view(url_name='schema'), name='swagger-ui'),
     
     # Endpoints API
-    path('api/', include('accounts.urls')),
-    path('api/', include('vaccines.urls')),
-    path('api/', include('centers.urls')),
-    path('api/', include('seances.urls')),
-    path('api/', include('appointments.urls')),
-    path('api/', include('vaccinations.urls')),
-    path('api/', include('reminders.urls')),
-    path('api/', include('dashboard.urls')),
+   
 ]

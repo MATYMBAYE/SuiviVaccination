@@ -1,5 +1,7 @@
 from rest_framework import serializers
 from django.contrib.auth import get_user_model
+from django.utils import timezone
+from datetime import datetime
 from .models import Appointment
 from seances.models import Session
 from seances.serializers import SessionSerializer
@@ -55,4 +57,18 @@ class AppointmentSerializer(serializers.ModelSerializer):
             if active_count.count() >= seance.capacite:
                 raise serializers.ValidationError("Cette séance a atteint sa capacité maximale.")
 
+        # 3. Validation : La séance ne doit pas être dans le passé (uniquement pour la création de nouveaux rendez-vous)
+        if not self.instance:
+            session_datetime = datetime.combine(seance.date, seance.heure)
+            from django.conf import settings
+            if settings.USE_TZ:
+                session_datetime = timezone.make_aware(session_datetime)
+                current_time = timezone.now()
+            else:
+                current_time = datetime.now()
+
+            if session_datetime < current_time:
+                raise serializers.ValidationError("Il n'est pas possible de prendre rendez-vous pour une séance dont la date et l'heure sont déjà passées.")
+
         return attrs
+

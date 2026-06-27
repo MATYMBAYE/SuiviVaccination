@@ -50,7 +50,7 @@ const AppointmentsList = () => {
               <div style={{ display: 'flex', gap: '2rem', flexWrap: 'wrap', alignItems: 'center' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <Calendar size={18} style={{ color: 'var(--color-secondary)' }} />
-                  <span style={{ fontWeight: '700', color: '#ffffff' }}>{new Date(a.seance.date).toLocaleDateString()}</span>
+                  <span style={{ fontWeight: '700', color: 'var(--color-text-primary)' }}>{new Date(a.seance.date).toLocaleDateString()}</span>
                 </div>
                 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -61,7 +61,7 @@ const AppointmentsList = () => {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <MapPin size={18} style={{ color: 'var(--color-secondary)' }} />
                   <div>
-                    <strong style={{ color: '#ffffff', fontSize: '0.9rem' }}>{a.seance.centre.nom}</strong>
+                    <strong style={{ color: 'var(--color-text-primary)', fontSize: '0.9rem' }}>{a.seance.centre.nom}</strong>
                     <div style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)' }}>{a.seance.centre.adresse}</div>
                   </div>
                 </div>

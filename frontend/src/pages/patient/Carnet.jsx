@@ -51,7 +51,7 @@ const DigitalCarnet = () => {
               </div>
               <strong style={{ textTransform: 'uppercase', letterSpacing: '0.15em', fontSize: '0.8rem', color: 'var(--color-accent)' }}>Certificat Officiel de Vaccination</strong>
             </div>
-            <h2 style={{ fontSize: '2.5rem', fontWeight: '800', color: '#ffffff', marginTop: '8px' }}>{patient.prenom} {patient.nom}</h2>
+            <h2 style={{ fontSize: '2.5rem', fontWeight: '800', color: 'var(--color-text-primary)', marginTop: '8px' }}>{patient.prenom} {patient.nom}</h2>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.25rem' }}>ID Patient : VAX-{patient.id}-{patient.nom.toUpperCase().slice(0, 3)}</p>
             <p style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', marginTop: '0.1rem' }}>Carnet généré automatiquement le : {new Date(date_creation).toLocaleDateString()}</p>
           </div>
@@ -82,7 +82,7 @@ const DigitalCarnet = () => {
                 <div className="timeline-marker"></div>
                 <div className="timeline-content">
                   <div className="timeline-date">Administré le {new Date(vax.date_vaccination).toLocaleDateString()}</div>
-                  <h4 style={{ color: '#ffffff', fontSize: '1.1rem', fontWeight: '700' }}>{vax.vaccin.nom} (Dose {vax.numero_dose})</h4>
+                  <h4 style={{ color: 'var(--color-text-primary)', fontSize: '1.1rem', fontWeight: '700' }}>{vax.vaccin.nom} (Dose {vax.numero_dose})</h4>
                   <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '0.25rem', fontSize: '0.8rem', color: 'var(--color-text-secondary)' }}>
                     <span>Fabricant : {vax.vaccin.fabricant}</span>
                     <span>•</span>

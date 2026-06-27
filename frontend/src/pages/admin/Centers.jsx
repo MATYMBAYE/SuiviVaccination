@@ -107,7 +107,7 @@ const CentersManagement = () => {
         {centers.map(c => (
           <div key={c.id} className="glass-card" style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <div>
-              <h4 style={{ fontSize: '1.2rem', color: '#ffffff', fontWeight: '700', marginBottom: '0.25rem' }}>{c.nom}</h4>
+              <h4 style={{ fontSize: '1.2rem', color: 'var(--color-text-primary)', fontWeight: '700', marginBottom: '0.25rem' }}>{c.nom}</h4>
               <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', minHeight: '48px' }}>{c.adresse}</p>
             </div>
             

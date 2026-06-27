@@ -114,7 +114,7 @@ const PatientsDirectory = () => {
             <div style={{ display: 'flex', justifyContent: 'space-between', justifyItems: 'center', alignItems: 'center', borderBottom: '1px solid var(--color-border)', paddingBottom: '1.25rem', marginBottom: '1.5rem' }}>
               <div>
                 <span style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>Carnet Vaccinal Numérique</span>
-                <h3 style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff', marginTop: '4px' }}>{carnet.patient.prenom} {carnet.patient.nom}</h3>
+                <h3 style={{ fontSize: '1.5rem', fontWeight: '800', color: 'var(--color-text-primary)', marginTop: '4px' }}>{carnet.patient.prenom} {carnet.patient.nom}</h3>
                 <span style={{ fontSize: '0.8rem', color: 'var(--color-accent)' }}>Créé le : {new Date(carnet.date_creation).toLocaleDateString()}</span>
               </div>
               <div style={{ display: 'flex', background: 'var(--gradient-glow)', padding: '0.5rem', borderRadius: '10px' }}>
@@ -133,7 +133,7 @@ const PatientsDirectory = () => {
                     <div className="timeline-marker"></div>
                     <div className="timeline-content">
                       <div className="timeline-date">Le {new Date(vax.date_vaccination).toLocaleDateString()}</div>
-                      <h4 style={{ color: '#ffffff', fontSize: '1.05rem', fontWeight: '700' }}>{vax.vaccin.nom} - Dose {vax.numero_dose}</h4>
+                      <h4 style={{ color: 'var(--color-text-primary)', fontSize: '1.05rem', fontWeight: '700' }}>{vax.vaccin.nom} - Dose {vax.numero_dose}</h4>
                       <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
                         Fabricant : {vax.vaccin.fabricant} | Administré par : {vax.agent.prenom} {vax.agent.nom}
                       </p>
